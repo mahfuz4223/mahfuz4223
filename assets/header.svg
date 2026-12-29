@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Mahfuz Ahmed, Android and web developer from Bangladesh">
+  <defs>
+    <pattern id="board" width="80" height="80" patternUnits="userSpaceOnUse" x="800" y="0">
+      <rect width="80" height="80" fill="#17302a"/>
+      <rect width="40" height="40" fill="#214239"/>
+      <rect x="40" y="40" width="40" height="40" fill="#214239"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#10211d"/>
+      <stop offset="1" stop-color="#10211d" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="320" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="#10211d"/>
+    <rect x="800" width="400" height="320" fill="url(#board)"/>
+    <rect x="800" width="180" height="320" fill="url(#fade)"/>
+    <path d="M900 260V180H940H1020V140V60H1060H1140V100" fill="none" stroke="#f2b84b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <g fill="#f2b84b">
+      <circle cx="900" cy="260" r="8"/>
+      <circle cx="940" cy="180" r="8"/>
+      <circle cx="1020" cy="140" r="8"/>
+      <circle cx="1060" cy="60" r="8"/>
+    </g>
+    <circle cx="1140" cy="100" r="13" fill="#10211d" stroke="#f2b84b" stroke-width="5"/>
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+      <text x="64" y="146" font-size="76" font-weight="700" fill="#f6f1e4" letter-spacing="-1.5">Mahfuz Ahmed</text>
+      <text x="67" y="198" font-size="30" fill="#c5d3cc">Android and web developer, Bangladesh</text>
+      <text x="67" y="256" font-size="24" fill="#f2b84b">Life is a game. Every move matters.</text>
+    </g>
+  </g>
+</svg>
