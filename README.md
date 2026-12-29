@@ -1,4 +1,4 @@
-<a href="https://github.com/mahfuz4223?tab=repositories"><img src="./assets/header.svg" width="100%" alt="Mahfuz Ahmed, Android and web developer from Bangladesh. I build Android apps, browser extensions, Windows tools and web products." /></a>
+<a href="https://github.com/mahfuz4223?tab=repositories"><img src="./assets/hero.svg" width="100%" alt="Mahfuz Ahmed, Android and web developer from Bangladesh. I build Android apps, browser extensions, Windows tools and web products." /></a>
 
 <p align="center">
   <a href="mailto:mahfuz4223@gmail.com"><img src="https://img.shields.io/badge/Email-214239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
