@@ -1,119 +1,38 @@
-<div align="center">
+<img src="./assets/header.svg" width="100%" alt="Mahfuz Ahmed, Android and web developer, Bangladesh" />
 
-# Hi 👋 I'm Mahfuz Ahmed
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Traveler;Android+%26+Web+Developer;SaaS+Enthusiast;Open+Source+Explorer;Turning+Ideas+Into+Products" />
-
-### Builder • Android & Web Developer • Open Source Enthusiast
+I build Android apps, browser extensions, desktop tools and web products. I started with Android in 2018, right after my SSC. I later studied Computer Science, then chose to teach myself by building things, and I still work that way.
 
 <p>
-<img src="https://komarev.com/ghpvc/?username=mahfuz4223&label=Profile+Views&color=0891b2&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/mahfuz4223?style=for-the-badge&logo=github" />
+  <a href="mailto:mahfuz4223@gmail.com"><img src="https://img.shields.io/badge/Email-214239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/mahfuz4223"><img src="https://img.shields.io/badge/LinkedIn-214239?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/mahfuz3325"><img src="https://img.shields.io/badge/Instagram-214239?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-</div>
+## Open source
 
----
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **[Keyhaven](https://github.com/mahfuz4223/keyhaven)** | Password manager, 2FA authenticator and passkeys in one browser extension. Encrypted on your device, with no account and no server. [Add to Chrome](https://chromewebstore.google.com/detail/keyhaven-password-manager/gbmahpdkmanilkmhblnfkemcdjdoodhf) | JavaScript |
+| **[Bloatware Remover](https://github.com/mahfuz4223/bloatware-remover)** | Removes preinstalled apps, ads and junk files from Windows 10 and 11. Nothing changes until you confirm. [Download](https://github.com/mahfuz4223/bloatware-remover/releases/latest) | Rust |
+| **[Bangla Hadith](https://github.com/mahfuz4223/bangla-hadith-api)** | Read and search six major hadith books in Bangla, with a free JSON API. | TypeScript, React |
+| **[Ztooly](https://github.com/mahfuz4223/Ztooly)** | More than 50 free online tools for images, data, QR codes and everyday developer work. | TypeScript, React |
 
-# 🚀 About Me
+## Products I build with my team
 
-Hi, I'm Mahfuz Ahmed from Bangladesh.
+- **[Z-Shot](https://z-shots.com)** is a Chrome extension for full-page screenshots, annotation, screen recording and step-by-step guides.
+- **[GetTried](https://gettried.com)** is a software directory with real reviews, verified pricing and side-by-side comparisons.
 
-My journey into programming began in 2018, right after completing my SSC. What started as curiosity quickly turned into a passion, and I took my first steps into the world of Android development. I spent countless hours learning, experimenting, breaking things, and building them again.
+**Also in progress:** TournaNext (esports tournament SaaS), BongoTripBD (tour and travel platform) and TruckTel Dashboard (tools for ETS2 and ATS).
 
-Later, I started studying Computer Science, but I eventually realized that my greatest lessons were coming from building and exploring on my own. I chose a different path and continued my journey as a self-taught developer, driven by curiosity and the desire to create useful things.
+## Tech I use
 
-Over the years, I expanded my interests beyond Android and began exploring web technologies, APIs, automation, cloud infrastructure, and open source. I enjoy turning ideas into reality and believe that learning never stops.
+| Area | Tools |
+| :-- | :-- |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=kotlin,java,flutter,dart,firebase" height="40" alt="Kotlin, Java, Flutter, Dart, Firebase" /> |
+| **Web** | <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,html,css" height="40" alt="TypeScript, JavaScript, React, Next.js, Vue, Tailwind CSS, HTML, CSS" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,wordpress,python,rust" height="40" alt="Node.js, Express, PHP, Laravel, WordPress, Python, Rust" /> |
+| **Data and servers** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,aws,linux,nginx" height="40" alt="MySQL, PostgreSQL, MongoDB, Docker, AWS, Linux, Nginx" /> |
 
-For me, programming is more than writing code—it's about solving problems, creating value, and continuously improving one step at a time.
+## Work with me
 
-> *Started with Android development in 2018, continued through self-learning, and never stopped building.* 🚀
-
-
-
----
-
-# 💼 What I Work On
-
-* 🚀 SaaS Products
-* 🌐 Web Applications
-* 📱 Android Applications
-* 🔗 APIs & Backend Systems
-* 🔌 WordPress Plugins
-* ⚙️ Automation Tools
-* 🤖 AI Tools
-* 🌍 Open Source Projects
-
----
-
-# 🚧 Building
-
-| Project               | Description                            |
-| --------------------- | -------------------------------------- |
-| 🌍 BongoTripBD        | Tour & Travel Platform                 |
-| 🏆 TournaNext         | Esports Tournament SaaS                |
-| 🛠 Ztooly             | AI-Powered Tools Platform              |
-| 📚 Hadith Bangla      | API & Mobile App                       |
-| 🚚 TruckTel Dashboard | ETS2 & ATS Tools                       |
-| 🔒 Private Projects   | SaaS, Client Projects & Internal Tools |
-
----
-
-# 🛠 Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vue,php,nodejs,python,express,flutter,kotlin,dart,mysql,postgres,mongodb,firebase,aws,docker,linux,nginx,git,github,postman,vscode,figma" alt="Tech Stack" />
-</p>
-
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahfuz4223&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mahfuz4223&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahfuz4223&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-
-![Snake animation](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
-
-
-
----
-
-# 🌐 Connect With Me
-
-
-<p align="center">
-<a href="mailto:mahfuz4223@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/mahfuz4223">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/mahfuz3325">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-</p>
-
-
----
-
-<div align="center">
-
-#### Life is a game. Every move matters.
-
-
-<div align="center">
-
-### 🚀 Always Open To Collaboration
-> *mahfuz4223@gmail.com*
-
-</div>
+I'm open to collaboration on Android, web and browser extension projects. Email me at **[mahfuz4223@gmail.com](mailto:mahfuz4223@gmail.com)**.
