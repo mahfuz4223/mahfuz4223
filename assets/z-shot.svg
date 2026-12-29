@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" role="img" aria-label="Z-Shot: Full-page screenshots, annotation, screen recording and step-by-step guides, all in Chrome.">
+<style>@keyframes w{0%{transform:scale(.12,.16)}30%,100%{transform:none}}.w{transform-origin:206px 72px;animation:w 6s cubic-bezier(.3,.7,.2,1) infinite}
+@keyframes a{to{stroke-dashoffset:-48}}.a{animation:a 1.4s linear infinite}
+@keyframes f{0%,44%{opacity:0}47%{opacity:.85}60%,100%{opacity:0}}.f{animation:f 6s infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="b" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="#17302a"/><path d="M0 0H40V40H0ZM40 40H80V80H40Z" fill="#214239" opacity=".55"/></pattern>
+<clipPath id="r"><rect width="680" height="440" rx="22"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="680" height="440" fill="#10211d"/><rect width="680" height="200" fill="url(#b)"/>
+<rect x="170" y="24" width="340" height="190" rx="12" fill="#f6f1e4"/><path d="M170 52V36a12 12 0 0 1 12-12H498a12 12 0 0 1 12 12V52Z" fill="#c5d3cc"/>
+<g fill="#10211d"><circle cx="188" cy="38" r="5"/><circle cx="205" cy="38" r="5"/><circle cx="222" cy="38" r="5"/></g>
+<rect x="222" y="84" width="96" height="78" rx="6" fill="#3a6b5d"/><path d="M340 92h110M340 116h86M340 140h100" stroke="#214239" stroke-width="9" stroke-linecap="round"/>
+<g class="w"><rect x="206" y="72" width="268" height="102" fill="#f2b84b" fill-opacity=".16"/><rect class="a" x="206" y="72" width="268" height="102" fill="none" stroke="#b9770a" stroke-width="5" stroke-dasharray="14 10" vector-effect="non-scaling-stroke"/></g>
+<rect class="f" x="206" y="72" width="268" height="102" fill="#fff" opacity="0"/><rect y="200" width="680" height="16" fill="#10211d"/>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"><text x="40" y="268" font-size="42" font-weight="700" fill="#f6f1e4">Z-Shot</text>
+<text x="640" y="266" font-size="24" font-weight="600" text-anchor="end" fill="#f2b84b">Extension</text><text x="40" y="318" font-size="28" fill="#c5d3cc">Full-page screenshots, annotation, screen</text><text x="40" y="356" font-size="28" fill="#c5d3cc">recording and step-by-step guides,</text><text x="40" y="394" font-size="28" fill="#c5d3cc">all in Chrome.</text></g></g></svg>
