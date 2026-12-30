@@ -1,4 +1,4 @@
-<a href="https://github.com/mahfuz4223?tab=repositories"><img src="./assets/hero.svg" width="100%" alt="Mahfuz Ahmed, Android and web developer from Bangladesh. I build Android apps, browser extensions, Windows tools and web products." /></a>
+<a href="https://github.com/mahfuz4223?tab=repositories"><img src="./assets/hero.svg" width="100%" alt="Mahfuz Ahmed, Android and web developer from Bangladesh. I build Android apps, browser extensions, Windows tools, web products and small AI models." /></a>
 
 <p align="center">
   <a href="mailto:mahfuz4223@gmail.com"><img src="https://img.shields.io/badge/Email-214239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -14,6 +14,8 @@ I'm Mahfuz, a self-taught developer from Bangladesh. I like taking an idea all t
 
 ## Open source tools
 
+<a href="https://github.com/mahfuz4223/hatlekha"><img src="./assets/hatlekha.svg" width="100%" alt="HatLekha: reads handwritten Bangla, offline. A 2.1 MB OCR model, free to use, with no internet and no API key. Made for Android, web and Python developers. Open source, beta." /></a>
+
 <p align="center">
   <a href="https://github.com/mahfuz4223/keyhaven"><img src="./assets/keyhaven.svg" width="335" alt="Keyhaven: password manager, 2FA codes and passkeys, encrypted on your device. No account, no server, no tracking. JavaScript." /></a>
   <a href="https://github.com/mahfuz4223/bloatware-remover"><img src="./assets/bloatware-remover.svg" width="335" alt="Bloatware Remover: clears preinstalled apps, ads and junk from Windows 10 and 11. Nothing changes until you confirm. Rust." /></a>
@@ -23,8 +25,9 @@ I'm Mahfuz, a self-taught developer from Bangladesh. I like taking an idea all t
 
 <p align="center">
   <b>Try one now:</b>
-  <a href="https://chromewebstore.google.com/detail/keyhaven-password-manager/gbmahpdkmanilkmhblnfkemcdjdoodhf">Add Keyhaven to Chrome</a> or
-  <a href="https://github.com/mahfuz4223/bloatware-remover/releases/latest">download Bloatware Remover</a>
+  <a href="https://chromewebstore.google.com/detail/keyhaven-password-manager/gbmahpdkmanilkmhblnfkemcdjdoodhf">Add Keyhaven to Chrome</a>,
+  <a href="https://github.com/mahfuz4223/bloatware-remover/releases/latest">download Bloatware Remover</a> or
+  <a href="https://huggingface.co/mahfuz4223/hatlekha">get HatLekha on Hugging Face</a>
 </p>
 
 ## Products I build with my team
@@ -44,6 +47,7 @@ I'm Mahfuz, a self-taught developer from Bangladesh. I like taking an idea all t
 | **Web and SaaS** | Web apps, dashboards and landing pages | <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,tailwind" height="36" alt="TypeScript, React, Next.js, Vue, Tailwind CSS" /> |
 | **Backends and APIs** | APIs, admin panels and WordPress plugins | <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,nodejs,python" height="36" alt="PHP, Laravel, WordPress, Node.js, Python" /> |
 | **Extensions and desktop** | Chrome, Edge and Firefox add-ons, Windows tools | <img src="https://skillicons.dev/icons?i=js,rust" height="36" alt="JavaScript, Rust" /> |
+| **Small AI models** | Bangla handwriting OCR that runs offline | <img src="https://skillicons.dev/icons?i=python,kotlin,js" height="36" alt="Python, Kotlin, JavaScript" /> |
 | **Data and servers** | Databases, hosting and deployment | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,linux" height="36" alt="MySQL, PostgreSQL, MongoDB, Docker, Linux" /> |
 
 ## Your move
